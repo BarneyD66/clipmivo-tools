@@ -10,6 +10,6 @@
     "node": ">=22"
   },
   "scripts": {
-    "test": "npm test --workspace=@clipmivo/cli && npm test --workspace=@clipmivo/mcp"
+    "test": "node scripts/check-packages.mjs && npm test --workspace=@clipmivo/cli && npm test --workspace=@clipmivo/mcp"
   }
 }
