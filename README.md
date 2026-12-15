@@ -31,10 +31,11 @@ Set `CLIPMIVO_API_KEY` using your shell or secret manager. Never put a real key 
 ```sh
 git clone https://github.com/BarneyD66/clipmivo-tools.git
 cd clipmivo-tools
-npm ci
+npm ci --ignore-scripts
 npm test
-node cli/bin/clipmivo.mjs models --json
 ```
+
+See [contributing](CONTRIBUTING.md) and [private security reporting](SECURITY.md).
 
 ## First video
 
